@@ -28,6 +28,11 @@ Topics I am interested in:
 
 _**Keywords**_: <br>
 
-**Human-robot interaction, "Theory of Mind", empathy, Perspective-taking, Social learning in artificial agent, HMI, communication between human and robots**
+**Human-robot interaction, "Theory of Mind", empathy, Perspective-taking, Social learning in an artificial agent, HMI, communication between human and robots**
 
-Sometimes I might post something else that looks irrelevant at a glance. If these continue to pile up, I might consider creating another repository/wiki but for now, I'll just put a visible marker on the side. 
+--- 
+
+Topic 1: Computational models of ToM
+Computational models of emotion inference in Theory of Mind: A review and roadmap [pdf](https://cocolab.stanford.edu/papers/OngEtAl18_Topics.pdf)
+
+- A list of literature is coming up. 
