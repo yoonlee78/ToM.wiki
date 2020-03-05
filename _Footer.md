@@ -1,0 +1,1 @@
+Sometimes I might post something else that looks irrelevant at a glance. If these continue to pile up, I might consider creating another repository/wiki but for now, I'll just put a visible marker on the side.
