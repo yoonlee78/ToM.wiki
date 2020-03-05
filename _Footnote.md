@@ -1,0 +1,1 @@
+If you are still wondering how psychology and AI can be combined, start from here: [griffith_interview](https://www.cs.princeton.edu/news/minds-and-machines-tom-griffiths-combines-psychology-and-artificial-intelligence)
