@@ -1,0 +1,1 @@
+1. On the Utility of Learning about Humans for Human-AI Coordination (Carroll, Shah, Ho, Griffiths, Seshia, Abbeel, & Dragan, 2020) [pdf](https://arxiv.org/pdf/1910.05789.pdf)
