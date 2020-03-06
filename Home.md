@@ -38,3 +38,7 @@ List of selected papers (_in progress_, subject to change)
 - Social-IQ: A Question Answering Benchmark for Artificial Social Intelligence, CVPR 2019 [link](http://openaccess.thecvf.com/content_CVPR_2019/papers/Zadeh_Social-IQ_A_Question_Answering_Benchmark_for_Artificial_Social_Intelligence_CVPR_2019_paper.pdf)
 
 - Cognitive bots and algorithmic humans: toward a shared understanding of social intelligence, 2019 [link](https://reader.elsevier.com/reader/sd/pii/S2352154618301979?token=45B6CBC3C398232A34F93FCC2488EF69BD25EA946640D184AC692E23B0E20BFB05DA4F0D95B8269B1450F4529720ED12)
+
+- Building machines that can learn and think like people [link](https://arxiv.org/pdf/1604.00289.pdf?source=post_page---------------------------)
+
+- 
