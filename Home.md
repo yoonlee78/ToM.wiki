@@ -31,8 +31,10 @@ _**Keywords**_: <br>
 **Human-robot interaction, "Theory of Mind", empathy, Perspective-taking, Social learning in an artificial agent, HMI, communication between human and robots**
 
 --- 
+List of selected papers (_in progress_, subject to change)
 
-Topic 1: Computational models of ToM
-Computational models of emotion inference in Theory of Mind: A review and roadmap [pdf](https://cocolab.stanford.edu/papers/OngEtAl18_Topics.pdf)
+- Computational models of emotion inference in Theory of Mind: A review and roadmap, 2018 [pdf](https://cocolab.stanford.edu/papers/OngEtAl18_Topics.pdf)
 
-- A list of literature is coming up. 
+- Social-IQ: A Question Answering Benchmark for Artificial Social Intelligence, CVPR 2019 [link](http://openaccess.thecvf.com/content_CVPR_2019/papers/Zadeh_Social-IQ_A_Question_Answering_Benchmark_for_Artificial_Social_Intelligence_CVPR_2019_paper.pdf)
+
+- Cognitive bots and algorithmic humans: toward a shared understanding of social intelligence, 2019 [link](https://reader.elsevier.com/reader/sd/pii/S2352154618301979?token=45B6CBC3C398232A34F93FCC2488EF69BD25EA946640D184AC692E23B0E20BFB05DA4F0D95B8269B1450F4529720ED12)
