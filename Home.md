@@ -41,4 +41,13 @@ List of selected papers (_in progress_, subject to change)
 
 - Building machines that can learn and think like people [link](https://arxiv.org/pdf/1604.00289.pdf?source=post_page---------------------------)
 
-- 
+- Scaling up Psychology via Scientific Regret Minimization: A Case Study in Moral Decisions [link](https://arxiv.org/pdf/1910.07581.pdf)
+
+- Predicting human decisions with behavioral theories and machine learning [link](https://arxiv.org/pdf/1904.06866.pdf)
+
+- Evaluating Theory of Mind in Question Answering [link](https://arxiv.org/pdf/1808.09352.pdf)
+
+- It Takes Two to Tango: Towards Theory of AI’s Mind [link](https://arxiv.org/pdf/1704.00717.pdf)
+
+- Human uncertainty makes classification more robust [link](https://arxiv.org/pdf/1908.07086.pdf)
+
