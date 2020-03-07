@@ -51,3 +51,5 @@ List of selected papers (_in progress_, subject to change)
 
 - Human uncertainty makes classification more robust [link](https://arxiv.org/pdf/1908.07086.pdf)
 
+- Cognitive Model Priors for Predicting Human Decisions [link](https://arxiv.org/pdf/1905.09397.pdf)
+   (large dataset on human decision making problems (Kahneman & Tversky, 1979))
