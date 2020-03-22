@@ -1,4 +1,4 @@
-Hello. My name is Yoon Kyung Lee. These are my notes on literature reviews of socio-emotional intelligence. My ultimate goal is to conduct an experiment/write a paper on training an agent of social intelligence so that it can collaborate with a human efficiently and safely.  
+Hello. My name is Yoon Kyung Lee. These are my notes on literature reviews on socio-emotional intelligence. My ultimate goal is to conduct an experiment/write a paper on training an agent of social intelligence so that it can collaborate with a human efficiently and safely.  
 
 I am reviewing papers on this topic not only from psychology alone but also from several related fields like computer science, computational linguistics, robotics, and NLP. 
 
@@ -33,6 +33,10 @@ _**Keywords**_: <br>
 --- 
 List of selected papers (_in progress_, subject to change)
 
+- Fletcher, P & Happe, Francesca & Frith, Uta & Baker, S & Dolan, Raymond & Frackowiak, Richard & Frith, Chris. (1995). Other Minds in the Brain: A Functional Imaging Study of “Theory of Mind” in Story Comprehension. Cognition. 57. 109-28. 10.1016/0010-0277(95)00692-R. 
+
+- White, S. J., Coniston, D., Rogers, R., & Frith, U. (2011). Developing the Frith‐Happé animations: A quick and objective test of Theory of Mind for adults with autism. Autism Research, 4(2), 149-154.[PubMed] [Google Scholar]
+
 - Computational models of emotion inference in Theory of Mind: A review and roadmap, 2018 [pdf](https://cocolab.stanford.edu/papers/OngEtAl18_Topics.pdf)
 
 - Social-IQ: A Question Answering Benchmark for Artificial Social Intelligence, CVPR 2019 [link](http://openaccess.thecvf.com/content_CVPR_2019/papers/Zadeh_Social-IQ_A_Question_Answering_Benchmark_for_Artificial_Social_Intelligence_CVPR_2019_paper.pdf)
@@ -52,4 +56,4 @@ List of selected papers (_in progress_, subject to change)
 - Human uncertainty makes classification more robust [link](https://arxiv.org/pdf/1908.07086.pdf)
 
 - Cognitive Model Priors for Predicting Human Decisions [link](https://arxiv.org/pdf/1905.09397.pdf)
-   (large dataset on human decision making problems (Kahneman & Tversky, 1979))
+   (large dataset on human decision-making problems (Kahneman & Tversky, 1979))
