@@ -33,7 +33,7 @@ _**Keywords**_: <br>
 --- 
 List of selected papers (_in progress_, subject to change)
 
-- Fletcher, P & Happe, Francesca & Frith, Uta & Baker, S & Dolan, Raymond & Frackowiak, Richard & Frith, Chris. (1995). Other Minds in the Brain: A Functional Imaging Study of “Theory of Mind” in Story Comprehension. Cognition. 57. 109-28. 10.1016/0010-0277(95)00692-R. 
+- Fletcher, P & Happe, Francesca & Frith, Uta & Baker, S & Dolan, Raymond & Frackowiak, Richard & Frith, Chris. (1995). Other Minds in the Brain: A Functional Imaging Study of “Theory of Mind” in Story Comprehension. Cognition. 57. 109-28. 10.1016/0010-0277(95)00692-R. [link](https://www.ncbi.nlm.nih.gov/pubmed/8556839)
 
 - White, S. J., Coniston, D., Rogers, R., & Frith, U. (2011). Developing the Frith‐Happé animations: A quick and objective test of Theory of Mind for adults with autism. Autism Research, 4(2), 149-154.[PubMed] [Google Scholar]
 
